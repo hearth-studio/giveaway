@@ -6,7 +6,7 @@
 
 Run giveaways in your Discord server. Post one in a command, members press **🎉 Enter** to join, and winners are drawn fairly at random when time runs out. You can limit entry to a role, end early, and reroll if a winner doesn't claim.
 
-**Add giveaway to your server** (invite link coming soon)
+**[Add giveaway to your server](https://discord.com/oauth2/authorize?client_id=1581713042620817633)**
 
 Built with discord.js v14 and TypeScript.
 
